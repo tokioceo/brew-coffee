@@ -1,0 +1,85 @@
+:root {
+  --coffee-dark: #3c2415;    /* тёмный кофе — для фона header/footer */
+  --coffee-medium: #6f4e37;  /* средний кофе — для текста заголовков */
+  --cream: #f5efe6;          /* кремовый — для фона страницы */
+  --accent: #d4a017;         /* карамельный акцент — для ссылок/hover */
+  --text-dark: #2b2b2b;      /* почти чёрный — для основного текста */
+}
+*{box-sizing: border-box;}
+header{
+    background-color: var(--coffee-dark);
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+     top: 0;
+     left: 0; 
+        width: 100%;
+}
+header img {
+    height: 60px;
+    width: auto;
+    display: block;
+    margin: 0 auto 10px;
+}
+header h1{
+    color: var(--cream);
+    font-size: 36px;
+}
+nav a{
+    color: var(--cream);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    display: inline-block; 
+    padding: 8px 12px;
+}
+nav a:hover{
+    color: var(--accent);
+}
+main{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 220px 20px 30px;
+}
+section{
+    margin-bottom: 40px;
+}
+section h2{
+    color: var(--coffee-medium);
+    border-bottom: 2px solid var(--coffee-medium);
+    padding-bottom: 8px;
+}
+body {
+    font-family: "Lato", Arial, sans-serif;
+}
+
+h1, h2 {
+    font-family: "Poppins", Arial, sans-serif;
+}h3 {
+    font-family: "Poppins", Arial, sans-serif;
+    color: var(--coffee-dark);
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+ul {
+    margin-top: 0;
+    padding-left: 20px;
+}
+.badge {
+    position: absolute;
+    top: -2px;
+    right: -34px;
+    background-color: var(--accent);
+    color: var(--coffee-dark);
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 8px;
+}
+footer{
+    background-color: var(--coffee-dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
